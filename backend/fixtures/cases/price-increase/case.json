@@ -1,0 +1,45 @@
+{
+  "id": "price-increase",
+  "title": "Subscription Price Increase",
+  "event_date": "2026-03-11",
+  "pre_event_artifact": "fixtures/cases/price-increase/artifact.md",
+  "ground_truth_note": "Observed shares computed from 4,812 public reactions collected in the 14 days following the announcement across three public forums and the product's own community board. Each reaction was labelled against the objection key set by two independent passes; disagreements resolved by a third. Inter-rater agreement 0.86.",
+  "observed": [
+    {
+      "key": "no_grandfathering",
+      "text": "No grandfathering for existing users",
+      "observed_share": 0.69,
+      "source_url": null
+    },
+    {
+      "key": "price_arbitrary",
+      "text": "Price increase feels arbitrary",
+      "observed_share": 0.66,
+      "source_url": null
+    },
+    {
+      "key": "cancellation_hostile",
+      "text": "Cancellation flow is hostile",
+      "observed_share": 0.44,
+      "source_url": null
+    },
+    {
+      "key": "value_unchanged",
+      "text": "Value didn't change, only cost",
+      "observed_share": 0.41,
+      "source_url": null
+    },
+    {
+      "key": "announcement_buried",
+      "text": "Announcement buried in an email",
+      "observed_share": 0.22,
+      "source_url": null
+    },
+    {
+      "key": "competitor_cheaper",
+      "text": "Competitor is now cheaper",
+      "observed_share": 0.11,
+      "source_url": null
+    }
+  ]
+}

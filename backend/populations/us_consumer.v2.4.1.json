@@ -1,0 +1,174 @@
+{
+  "id": "us_consumer",
+  "version": "v2.4.1",
+  "universe_size": 312842119,
+  "calibration": 0.892,
+  "calibration_error": 0.013,
+  "calibration_history": [
+    ["v2.0.0", 0.781],
+    ["v2.1.0", 0.804],
+    ["v2.2.0", 0.823],
+    ["v2.3.0", 0.851],
+    ["v2.4.1", 0.892]
+  ],
+  "sources": [
+    { "name": "Social conversations", "doc_count": 12842119, "collected": "2026-01-15" },
+    { "name": "News & editorial", "doc_count": 4731992, "collected": "2026-01-15" },
+    { "name": "Forums & communities", "doc_count": 3210884, "collected": "2026-01-20" },
+    { "name": "Public surveys", "doc_count": 1872663, "collected": "2025-12-01" }
+  ],
+  "clusters": [
+    {
+      "id": "pragmatic_progressives",
+      "name": "Pragmatic Progressives",
+      "weight": 0.173,
+      "calibration": 0.812,
+      "traits": {
+        "incentive": { "mean": 0.4, "std": 0.6 },
+        "prior_exposure": { "mean": 0.9, "std": 0.5 },
+        "risk_tolerance": { "mean": 0.3, "std": 0.7 },
+        "platform_norm": { "mean": 0.6, "std": 0.5 },
+        "language_register": { "mean": 0.5, "std": 0.4 }
+      },
+      "memory_anchor_pool": [
+        "switched tools once before over a pricing change and regretted the migration",
+        "reads changelogs and notices what stopped being mentioned",
+        "has recommended this product internally and feels responsible for it",
+        "believes companies should be allowed to charge more if they say why"
+      ]
+    },
+    {
+      "id": "cautious_optimists",
+      "name": "Cautious Optimists",
+      "weight": 0.152,
+      "calibration": 0.784,
+      "traits": {
+        "incentive": { "mean": 0.2, "std": 0.5 },
+        "prior_exposure": { "mean": 0.3, "std": 0.6 },
+        "risk_tolerance": { "mean": 0.6, "std": 0.5 },
+        "platform_norm": { "mean": 0.1, "std": 0.6 },
+        "language_register": { "mean": 0.2, "std": 0.5 }
+      },
+      "memory_anchor_pool": [
+        "generally gives companies the benefit of the doubt",
+        "waits to see what other people say before forming a view",
+        "has been happy with the product and is reluctant to be angry about it",
+        "notices tone more than numbers"
+      ]
+    },
+    {
+      "id": "skeptical_independents",
+      "name": "Skeptical Independents",
+      "weight": 0.148,
+      "calibration": 0.801,
+      "traits": {
+        "incentive": { "mean": -0.6, "std": 0.7 },
+        "prior_exposure": { "mean": 1.1, "std": 0.4 },
+        "risk_tolerance": { "mean": -0.4, "std": 0.6 },
+        "platform_norm": { "mean": 0.8, "std": 0.5 },
+        "language_register": { "mean": 0.7, "std": 0.5 }
+      },
+      "memory_anchor_pool": [
+        "has watched this exact playbook run at three other companies",
+        "assumes the quiet part is the part that matters",
+        "checks whether existing customers were mentioned at all",
+        "distrusts the phrase 'no action is needed on your part'"
+      ]
+    },
+    {
+      "id": "cost_sensitive",
+      "name": "Cost Sensitive",
+      "weight": 0.132,
+      "calibration": 0.765,
+      "traits": {
+        "incentive": { "mean": -1.2, "std": 0.5 },
+        "prior_exposure": { "mean": 0.2, "std": 0.6 },
+        "risk_tolerance": { "mean": -0.8, "std": 0.5 },
+        "platform_norm": { "mean": 0.0, "std": 0.7 },
+        "language_register": { "mean": -0.3, "std": 0.6 }
+      },
+      "memory_anchor_pool": [
+        "runs a small team where every seat is a real decision",
+        "has a spreadsheet of what every tool costs per month",
+        "already compared alternatives last quarter",
+        "a 33% increase is not a rounding error at their scale"
+      ]
+    },
+    {
+      "id": "status_quo_defenders",
+      "name": "Status Quo Defenders",
+      "weight": 0.114,
+      "calibration": 0.736,
+      "traits": {
+        "incentive": { "mean": 0.1, "std": 0.5 },
+        "prior_exposure": { "mean": 0.7, "std": 0.5 },
+        "risk_tolerance": { "mean": -1.0, "std": 0.4 },
+        "platform_norm": { "mean": -0.4, "std": 0.6 },
+        "language_register": { "mean": 0.0, "std": 0.5 }
+      },
+      "memory_anchor_pool": [
+        "signed up under the old terms and considers that a contract",
+        "hates migration more than they hate paying more",
+        "expects to be treated differently as a long-standing customer",
+        "would accept the increase if grandfathering were offered"
+      ]
+    },
+    {
+      "id": "disengaged_skeptics",
+      "name": "Disengaged Skeptics",
+      "weight": 0.098,
+      "calibration": 0.701,
+      "traits": {
+        "incentive": { "mean": -0.3, "std": 0.8 },
+        "prior_exposure": { "mean": -0.9, "std": 0.5 },
+        "risk_tolerance": { "mean": 0.0, "std": 0.8 },
+        "platform_norm": { "mean": -0.7, "std": 0.6 },
+        "language_register": { "mean": -0.6, "std": 0.7 }
+      },
+      "memory_anchor_pool": [
+        "did not read past the price table",
+        "will notice this on the invoice, not in the email",
+        "has low expectations of software companies generally",
+        "reacts strongly but briefly, then forgets"
+      ]
+    },
+    {
+      "id": "value_seekers",
+      "name": "Value Seekers",
+      "weight": 0.097,
+      "calibration": 0.779,
+      "traits": {
+        "incentive": { "mean": -0.5, "std": 0.6 },
+        "prior_exposure": { "mean": 0.5, "std": 0.5 },
+        "risk_tolerance": { "mean": 0.2, "std": 0.6 },
+        "platform_norm": { "mean": 0.3, "std": 0.6 },
+        "language_register": { "mean": 0.1, "std": 0.5 }
+      },
+      "memory_anchor_pool": [
+        "wants a specific list of what got better, not a claim that things got better",
+        "counts features they actually use, not features shipped",
+        "will do the math on price per seat per outcome",
+        "considers 'we shipped 40 features' meaningless without naming them"
+      ]
+    },
+    {
+      "id": "early_adopters",
+      "name": "Early Adopters",
+      "weight": 0.086,
+      "calibration": 0.843,
+      "traits": {
+        "incentive": { "mean": 0.7, "std": 0.5 },
+        "prior_exposure": { "mean": 1.3, "std": 0.4 },
+        "risk_tolerance": { "mean": 1.0, "std": 0.5 },
+        "platform_norm": { "mean": 1.1, "std": 0.4 },
+        "language_register": { "mean": 0.8, "std": 0.4 }
+      },
+      "memory_anchor_pool": [
+        "was here before it was good and feels ownership",
+        "amplifies loudly in either direction",
+        "other people wait to see what this group says",
+        "cares about precedent more than this specific price"
+      ]
+    }
+  ]
+}

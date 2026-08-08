@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+# Root CHORUS launcher script
+ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+export PYTHONPATH="$ROOT_DIR/server:$PYTHONPATH"
+
+if [ -f "$ROOT_DIR/.venv/bin/python3" ]; then
+    exec "$ROOT_DIR/.venv/bin/python3" -m chorus.cli "$@"
+else
+    exec python3 "$ROOT_DIR/server/chorus/cli.py" "$@"
+fi
